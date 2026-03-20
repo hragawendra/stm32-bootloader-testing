@@ -1,0 +1,25 @@
+# Build output
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.a
+*.su
+
+# CubeIDE workspace metadata
+.metadata/
+.settings/
+*.launch
+RemoteSystemsTempFiles/
+
+# CubeMX backup files
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
